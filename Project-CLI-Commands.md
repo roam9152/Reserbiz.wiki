@@ -1,0 +1,28 @@
+This contains list of useful CLI commands that can be used on the project.
+
+## DOTNET CLI COMMON COMMAND:
+* **dotnet new webapi -n name** = Create new .NET project.
+* **dotnet add <PROJECT_DESTINATION> reference <PROJECT_SOURCE>** = Add reference project to current project.
+* **dotnet watch run** = Run dotnet project.
+* **dotnet ef migrations add <MIGRATIONNAME> -c <DB CONTEXT NAME> -s ..\ReserbizAPP.API** = Specify specific db context if have multiple dbContext in the project.
+* **dotnet ef database update** = Update db based on the latest migration.
+* **dotnet ef database update -c <DB CONTEXT NAME> -s <MAIN_PROJECT>** = database update for specific db context if has multiple context db on project.
+* **dotnet ef database update <MIGRATION NAME> -c <DB CONTEXT NAME> -s <MAIN_PROJECT>** = rollback db to a specific migration.
+* **dotnet ef migrations remove -c <DB CONTEXT NAME>** = Remove latest migration. Specify specific db context if have multiple dbContext in the project.
+* **dotnet publish -o D:/Websites/RESERBIZ_WEB_API** = publish command to specific path.
+* **dotnet test** - Run test project.
+* **dotnet ef --version** - check dotnet tool version.
+* **dotnet tool update --global dotnet-ef** - Update dotnet tool version.
+* **dotnet run --environment "<Development | Production>"** = Run project with specified environment.
+
+## NATIVESCRIPT CLI COMMAND:
+* **ns debug <platform>** = Run the application on debug mode
+* **ns debug <platform> --compileSdk <SDKVersion>** = Run the application on debug mode and on a specifici SDK Version.
+* **ns clean** = Clean project application.
+* **ns build android --release --key-store-path <path-to-your-keystore> --key-store-password <your-key-store-password> --key-store-alias <your-alias-name> --key-store-alias-password <your-alias-password>**  = Build a release apk for the application.
+* **ns test <platform>** = Run unit tests.
+* **ns run <platform> --env.production** = Run application using production environment.
+
+## ANGULAR CLI COMMAND:
+* **ng serve** = Run the application.
+* **ng build --configuration production** = build project file in prod mode.
