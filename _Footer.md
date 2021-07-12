@@ -1,1 +1,1 @@
-This is a custom footer
+All Rights Reserved. 2019
