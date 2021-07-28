@@ -22,6 +22,7 @@ This contains list of useful CLI commands that can be used on the project.
 * **ns build android --release --key-store-path <path-to-your-keystore> --key-store-password <your-key-store-password> --key-store-alias <your-alias-name> --key-store-alias-password <your-alias-password>**  = Build a release apk for the application.
 * **ns test <platform>** = Run unit tests.
 * **ns run <platform> --env.production** = Run application using production environment.
+* **ns build <platform> --env.production** = Build the application using the production environment
 
 ## ANGULAR CLI COMMAND:
 * **ng serve** = Run the application.
