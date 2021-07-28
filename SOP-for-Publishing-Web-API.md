@@ -2,7 +2,7 @@
 This page contains the instructions to publish the Reserbiz Web API.
 
 ## Procedures.
-1. Open Visual Studio.
+1. Open Visual Studio and open the Reserbiz solution.
 2. Switch to master branch and make sure code base is synced with the origin.
 3. On the **Solution Explorer**, locate the project **ReserbizAPP.API** then right click and select **Publish** option.
 4. From within the Publish page, look for **More** option and select **Edit** sub-option. This will open up a dialog containing the web deploy settings. Make sure everything is ok. Normally password field is empty, if this is the case then enter the password (password is available on KeePass).
