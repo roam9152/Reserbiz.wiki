@@ -14,7 +14,7 @@ cd .\ReserbizAPP\
 ns build android --release --env.production
 ```
 5. After the building process from the visual studio code, now open the Android Studio. Make sure to open the project directory where the android application was built which is normally in _D:\Projects\ReSerBiz\ReserbizAPP\platforms\android_ directory.
-6. Still on the Android Studion, we are going to generate the bundle file for the application. Now, on the main menu available on the android studio, go to _Build -> Generate Signed Bundle/APK_. This will open up a dialog. This dialog consist of several steps for generating bundle file. Follow the steps below:
+6. Still on the Android Studio, we are going to generate the bundle file for the application. Now, on the main menu available on the android studio, go to _Build -> Generate Signed Bundle/APK_. This will open up a dialog. This dialog consist of several steps for generating bundle file. Follow the steps below:
 * Select **Android App Bundle** option, Click Next.
 * On the **Key store path** field, locate the app key store for the application which is located at _D:\Projects\ReSerBiz\ReserbizAPP\reserbiz-app.keystore_. Provide the **Key store password**, **Key alias** and **key password** which can be found on Keepass then click Next.
 * Leave whatever the default path on the **Destination Folder** field. Under **Build Variants**, select **release** option then click Finish button.
