@@ -46,7 +46,7 @@ Reserbiz
 ```sql
 SELECT TOP 1 * FROM Clients WHERE [Type] = 1 ORDER BY Id DESC
 ```
-10. On the SSMS application, connect to the database live server **sql5104.site4now.net** using the username **db_a727c0_dbreserbizsyssql_admin**, password can be found on Keepass. Open a new query window and run the script provided below. Use the column values of the newly created demo client information from the script provided on the previous step to supply on the following variables below on the script.
+10. On the SSMS application, connect to the database live server **sql5104.site4now.net** using the username **db_a727c0_dbreserbizsyssql_admin**, password can be found on Keepass. Open a new query window and run the script provided below. Use the column values of the newly created demo client information from the script provided on the previous step to supply on the following variables below on the script. For now, we will only provide the Company Name, Database Name, Database HashName, Contact Number, Date Joined and Date Created. After we import the actual database on the live server on the succeeding steps, we will then provide the Database Server, Database Username and Database Password.
 
 ```sql
 USE db_a727c0_dbreserbizsyssql;
@@ -102,7 +102,31 @@ INSERT INTO Clients (
 
 ```
 11. At this point, we will now import the database to live server. To do this, login to the hosting server website. Account credentials is available on Keepass.
-12. Proceed to _Database -> MSSSQL_. Click the **Add Database** button. This will open up a dialog. On the database name field, make sure to enter the database name, the only thing that we will provide on the field is the portion of the database name after the prefix **db_a727c0_**. Example: demo36 so the final name is db_a727c0_demo36. For the password field, we will provide a standard password which is **Starta123**.
+12. Proceed to _Database -> MSSSQL_. Click the **Add Database** button. This will open up a dialog. On the database name field, make sure to enter the database name, the only thing that we will provide on the field is the portion of the database name after the prefix **db_a727c0_**. _Example: demo36 so the final name is db_a727c0_demo36_. For the password field, we will provide a standard password which is **Starta123**. On this particular process, what we did is we create a new database user account with one database. The **Login ID** will be the username, the server is the **[SQLDomainServer].site4now.net** and the password is **Starta123**. Add this new database server credentials as a new entry on Keepass under _Personal/Reserbiz/Database_ Accounts group.
 13. Back from step #8, we have created a backup of the newly created database. Now, we will import it on the live database server. On the hosting webserver, go to **Files**. From the list of directory, select folder named **db**. From this folder, upload the database backup file.
 14. Back on the _Databases -> MSSSQL_, click the **Restore** option on the database that we recently created. From the restore page, go to the **From My Account** tab. From the left panel, locate the database backup file that we have just uploaded from the previous step and click **Submit** button. This will start the process of restoring the database. This will normally take just few minutes.
-14. Back on the _Databases -> MSSSQL_, click on More icon -> Database User Manager menu option. On this page, we will assign the shared database user credentials on the newly restored database. This credentials will be used on the connection string. 
+15. Back on the _Databases -> MSSSQL_, on the newly created database, click on _More icon -> Database User Manager menu_ option. On this page, we will assign the shared database user credentials on the newly restored database. This credentials will be used on the connection string. 
+* If there is already an existing shared database user under the database server where the newly created database belongs, then assign this shared db user. To do this, click the **Assign Additional DB** button from any of the database in list that belongs to the same database server. From inside the dialog, select the database from the list and click Submit button.
+* If there is no shared database user under the database server where the newly created database belongs, then we will create one and assign this to the database. To do this, click the **+MSSQL User** button above. From the database dropdown, select the newly created database. Then on Username field, provide the username, we will have a standard naming for this which is **reserbiz[N]** where **N** is the current number of shared db user that we have. For password, we will just provide **Starta123**. Click the **Check All** button to enable all Roles & Permissions. Lastly, click the **Submit** button.
+16. After successfully doing the step #15, we have now the database on the live server.
+17. Back on step #10, we have inserted the information related with the newly created database on table Clients. Now, we will have to update it and provide the Database Server, Database Username and Database Password that we have gathered during the process of importing database on the live server. Provide the database user credentials and run the script below.
+```sql
+USE db_a727c0_dbreserbizsyssql;
+
+DECLARE @Id INT
+DECLARE @DbServer VARCHAR(MAX)
+DECLARE @DbUsername VARCHAR(MAX)
+DECLARE @DbPassword VARCHAR(MAX)
+
+SET @Id = <ClientId>;
+SET @DbServer = '<Database Server>';
+SET @DbUsername = <Shared Database Username>;
+SET @DbPassword = <Shared Database Password>;
+
+UPDATE Clients SET 
+	DBPassword = @DbPassword
+	, DBServer = @DbServer
+	, DBusername = @DbUsername 
+WHERE Id = @Id
+```
+18. Test the database on the mobile application by login in using the credentials provided on the email from the step #7. 
