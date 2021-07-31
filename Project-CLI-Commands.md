@@ -1,6 +1,6 @@
 This contains list of useful CLI commands that can be used on the project.
 
-## DOTNET CLI COMMON COMMAND:
+## DOTNET CLI COMMON COMMANDS:
 * **dotnet new webapi -n name** = Create new .NET project.
 * **dotnet add <PROJECT_DESTINATION> reference <PROJECT_SOURCE>** = Add reference project to current project.
 * **dotnet watch run** = Run dotnet project.
@@ -15,7 +15,7 @@ This contains list of useful CLI commands that can be used on the project.
 * **dotnet tool update --global dotnet-ef** - Update dotnet tool version.
 * **dotnet run --environment "<Development | Production>"** = Run project with specified environment.
 
-## NATIVESCRIPT CLI COMMAND:
+## NATIVESCRIPT CLI COMMANDS:
 * **ns debug <platform>** = Run the application on debug mode
 * **ns debug <platform> --compileSdk <SDKVersion>** = Run the application on debug mode and on a specifici SDK Version.
 * **ns clean** = Clean project application.
@@ -24,6 +24,10 @@ This contains list of useful CLI commands that can be used on the project.
 * **ns run <platform> --env.production** = Run application using production environment.
 * **ns build <platform> --env.production** = Build the application using the production environment
 
-## ANGULAR CLI COMMAND:
+## ANGULAR CLI COMMANDS:
 * **ng serve** = Run the application.
 * **ng build --configuration production** = build project file in prod mode.
+
+## DOCKER CLI COMMANDS:
+* **docker build -t <DOCKER_IMAGE_NAME> .** =  This generates a docker image based on the content Dockerfile. Specifying Docker image name is recommended.
+* **docker run -d -p <INTERNAL_EXPOSED_PORT>:<EXTERNAL_HOST_PORT> --name <DOCKER CONTAINER INSTANCE NAME> <DOCKER IMAGE NAME>** - This creates an instance of a container for the docker image specified.
