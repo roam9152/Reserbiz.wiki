@@ -30,5 +30,6 @@ This contains list of useful CLI commands that can be used on the project.
 
 ## DOCKER CLI COMMANDS:
 * **docker build -t <DOCKER_IMAGE_NAME> .** =  This generates a docker image based on the content Dockerfile. Specifying Docker image name is recommended.
+* **docker build -f <PATH_OF_THE_DOCKER_FILE> -t <DOCKER_IMAGE_NAME> .** - This is a variety of docker build command that should be run on the solution file directory level so any external class library that are referenced the the project will be included.
 * **docker run -d -p <INTERNAL_EXPOSED_PORT>:<EXTERNAL_HOST_PORT> --name <DOCKER CONTAINER INSTANCE NAME> <DOCKER IMAGE NAME>** - This creates an instance of a container for the docker image specified.
 * **docker stop <DOCKER_CONTAINER_NAME>** - Stops the container from running.
