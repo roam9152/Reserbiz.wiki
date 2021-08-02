@@ -6,9 +6,9 @@ This contains list of useful CLI commands that can be used on the project.
 * **dotnet watch run** = Run dotnet project.
 * **dotnet ef migrations add <MIGRATIONNAME> -c <DB CONTEXT NAME> -s ..\ReserbizAPP.API** = Specify specific db context if have multiple dbContext in the project.
 * **dotnet ef database update** = Update db based on the latest migration.
-* **dotnet ef database update -c <DB CONTEXT NAME> -s <MAIN_PROJECT>** = database update for specific db context if has multiple context db on project.
-* **dotnet ef database update <MIGRATION NAME> -c <DB CONTEXT NAME> -s <MAIN_PROJECT>** = rollback db to a specific migration.
-* **dotnet ef migrations remove -c <DB CONTEXT NAME>** = Remove latest migration. Specify specific db context if have multiple dbContext in the project.
+* **dotnet ef database update -c <DB CONTEXT_NAME> -s <MAIN_PROJECT>** = database update for specific db context if has multiple context db on project.
+* **dotnet ef database update <MIGRATION_NAME> -c <DB_ONTEXT_NAME> -s <MAIN_PROJECT>** = rollback db to a specific migration.
+* **dotnet ef migrations remove -c <DB_CONTEXT_NAME>** = Remove latest migration. Specify specific db context if have multiple dbContext in the project.
 * **dotnet publish -o D:/Websites/RESERBIZ_WEB_API** = publish command to specific path.
 * **dotnet test** - Run test project.
 * **dotnet ef --version** - check dotnet tool version.
