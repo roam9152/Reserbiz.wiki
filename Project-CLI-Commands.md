@@ -35,3 +35,6 @@ This contains list of useful CLI commands that can be used on the project.
 * **docker stop <DOCKER_CONTAINER_NAME>** - Stops the container from running.
 * **docker cp 'local\file\path' <CONTAINER_NAME>:/file/path/inside/container** = Copy file from host to container.
 * **docker <CONTAINER_NAME> rm -rf /file/path/inside/container** = Removes specific file inside container.
+* **docker-compose --file <DOCKER_COMPOSE_FILE_PATH> up** = Create and start containers from specific docker compose file.
+* **docker-compose stop** = Stop and remove resources.
+* **docker-compose --help** = List all available commands.
