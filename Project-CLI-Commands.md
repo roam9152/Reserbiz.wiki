@@ -39,4 +39,4 @@ This contains list of useful CLI commands that can be used on the project.
 * **docker-compose stop** = Stop and remove resources.
 * **docker-compose --help** = List all available commands.
 * **docker system prune** = performs a prune on containers, images and a few other less-storage-hungry components within Docker.
-* **Optimize-VHD -Path c:\path\to\data.vhdx -Mode Full** = Optimize virtual hard disk (ext4.vhdx) where docker files are stored.
+* **Optimize-VHD -Path C:\Users\roi\AppData\Local\Docker\wsl\data\ext4.vhdx -Mode Full** = Optimize virtual hard disk (ext4.vhdx) where docker files are stored.
