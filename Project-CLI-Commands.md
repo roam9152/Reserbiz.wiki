@@ -38,6 +38,5 @@ This contains list of useful CLI commands that can be used on the project.
 * **docker-compose --file <DOCKER_COMPOSE_FILE_PATH> up** = Create and start containers from specific docker compose file.
 * **docker-compose stop** = Stop and remove resources.
 * **docker-compose --help** = List all available commands.
+* **docker system prune** = performs a prune on containers, images and a few other less-storage-hungry components within Docker.
 * **Optimize-VHD -Path c:\path\to\data.vhdx -Mode Full** = Optimize virtual hard disk (ext4.vhdx) where docker files are stored.
-
-## Optimize Docker 
