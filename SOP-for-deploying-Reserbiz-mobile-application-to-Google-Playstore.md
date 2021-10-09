@@ -11,7 +11,7 @@ Deploying the application on Google Playstore consist of two steps. First is, we
 4. From within the visual studio code, open terminal window and run the cli command below. This will basically navigate to the Reserbiz project directory and build the project on android platform using the production environment settings which is the _D:\Projects\ReSerBiz\ReserbizAPP\src\environments\environment.prod.ts_.
 ```cmd
 cd .\ReserbizAPP\
-ns build android --release --env.production
+ns build android --env.production
 ```
 5. After the building process from the visual studio code, now open the Android Studio. Make sure to open the project directory where the android application was built which is normally in _D:\Projects\ReSerBiz\ReserbizAPP\platforms\android_ directory.
 6. Still on the Android Studio, we are going to generate the bundle file for the application. Now, on the main menu available on the android studio, go to _Build -> Generate Signed Bundle/APK_. This will open up a dialog. This dialog consist of several steps for generating bundle file. Follow the steps below:
